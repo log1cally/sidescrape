@@ -1,0 +1,426 @@
+{
+ "1": {
+  "note": "Insane copy (fair) as the base; one behaviour at a time",
+  "cases": 120,
+  "opps": "hard,insane",
+  "seed": 700000,
+  "common": {},
+  "variants": {
+   "base": {},
+   "plan-mass": {
+    "team.plan": "mass"
+   },
+   "plan-two": {
+    "team.plan": "two"
+   },
+   "focus-ttk": {
+    "team.focusEvery": 0.5,
+    "team.focusMin": 2
+   },
+   "focus-ttk1": {
+    "team.focusEvery": 0.5,
+    "team.focusMin": 1
+   },
+   "tgt-ttk": {
+    "all.tgt": true
+   },
+   "cohesion200": {
+    "all.cohesion": 200
+   },
+   "outnumber2": {
+    "all.outnumber": 2,
+    "all.regroupW": 15
+   },
+   "peekAll": {
+    "all.peekAll": true,
+    "all.peekMinReload": 2
+   },
+   "peekSafe2": {
+    "all.peekSafe": 2
+   },
+   "standoff15": {
+    "all.standoff": 15
+   },
+   "support10": {
+    "all.supportW": 10
+   },
+   "scootAll3": {
+    "all.scootAll": 3
+   },
+   "noTraits": {
+    "all.noTraits": true
+   },
+   "hold-long": {
+    "prof.holdTime": [
+     60,
+     80
+    ],
+    "prof.quietSelf": 25
+   }
+  }
+ },
+ "2": {
+  "note": "base: shoot and scoot for every class (scootAll 3 s)",
+  "cases": 120,
+  "opps": "hard,insane",
+  "seed": 710000,
+  "common": {
+   "all.scootAll": 3
+  },
+  "variants": {
+   "base": {},
+   "scoot2": {
+    "all.scootAll": 2
+   },
+   "scoot5": {
+    "all.scootAll": 5
+   },
+   "scootAny": {
+    "all.scootAny": true
+   },
+   "+two": {
+    "team.plan": "two"
+   },
+   "+twoB": {
+    "team.plan": "twoB"
+   },
+   "+cohesion200": {
+    "all.cohesion": 200
+   },
+   "+noTraits": {
+    "all.noTraits": true
+   },
+   "+peekAll": {
+    "all.peekAll": true,
+    "all.peekMinReload": 2
+   },
+   "+combo": {
+    "team.plan": "two",
+    "all.cohesion": 200,
+    "all.noTraits": true
+   },
+   "+fireDisc3": {
+    "all.fireDiscipline": 3
+   },
+   "+retreat50": {
+    "all.retreatHP": 0.5
+   },
+   "+retreat15": {
+    "all.retreatHP": 0.15
+   },
+   "+leadHeavy100": {
+    "all.leadHeavy": 100
+   },
+   "+cover1": {
+    "all.coverWait": true,
+    "all.returnLead": 1
+   },
+   "+cover2": {
+    "all.coverWait": true,
+    "all.returnLead": 2
+   }
+  }
+ },
+ "3": {
+  "note": "base: scoot + two-lane plan + fight on to 15% + cohesion 200 + no personalities (heavyAngle20 and medAngle10 crashed on a bug and were re-screened in round 4)",
+  "cases": 200,
+  "opps": "hard,insane",
+  "seed": 720000,
+  "common": {
+   "all.scootAll": 3,
+   "team.plan": "two",
+   "all.retreatHP": 0.15,
+   "all.cohesion": 200,
+   "all.noTraits": true
+  },
+  "variants": {
+   "base": {},
+   "retreat0": {
+    "all.retreatHP": 0
+   },
+   "retreat25": {
+    "all.retreatHP": 0.25
+   },
+   "twoB": {
+    "team.plan": "twoB"
+   },
+   "massFlank": {
+    "team.plan": "mass-flank"
+   },
+   "cohesion350": {
+    "all.cohesion": 350
+   },
+   "cohesion120": {
+    "all.cohesion": 120
+   },
+   "cover1": {
+    "all.coverWait": true,
+    "all.returnLead": 1
+   },
+   "scootAny": {
+    "all.scootAny": true
+   },
+   "outnumber2": {
+    "all.outnumber": 2,
+    "all.regroupW": 15
+   },
+   "focusTTK": {
+    "team.focusEvery": 0.5,
+    "team.focusMin": 2
+   },
+   "hold60": {
+    "prof.holdTime": [
+     55,
+     70
+    ]
+   },
+   "quietLight2": {
+    "cls.light.quietK": 2.5
+   },
+   "tdRange": {
+    "cls.td.rangeK": 1.1
+   },
+   "heavyAngle20": {
+    "cls.heavy.angle": 20
+   },
+   "medAngle10": {
+    "cls.medium.angle": 10
+   }
+  }
+ },
+ "4": {
+  "note": "base: whole team on one flank (mass-flank) + scoot + fight on to 15% + cohesion 200 + no personalities",
+  "cases": 200,
+  "opps": "hard,insane",
+  "seed": 730000,
+  "common": {
+   "all.scootAll": 3,
+   "team.plan": "mass-flank",
+   "all.retreatHP": 0.15,
+   "all.cohesion": 200,
+   "all.noTraits": true
+  },
+  "variants": {
+   "base": {},
+   "massCentre": {
+    "team.plan": "mass"
+   },
+   "noRotations": {
+    "prof.insane": {
+     "habits": true,
+     "doublePeek": true,
+     "stagger": true,
+     "rotations": false,
+     "tradeHP": true,
+     "wiggle": true,
+     "fakeCaps": true,
+     "predictive": true
+    }
+   },
+   "noStagger": {
+    "prof.insane": {
+     "habits": true,
+     "doublePeek": true,
+     "stagger": false,
+     "rotations": true,
+     "tradeHP": true,
+     "wiggle": true,
+     "fakeCaps": true,
+     "predictive": true
+    }
+   },
+   "noFakeCaps": {
+    "prof.insane": {
+     "habits": true,
+     "doublePeek": true,
+     "stagger": true,
+     "rotations": true,
+     "tradeHP": true,
+     "wiggle": true,
+     "fakeCaps": false,
+     "predictive": true
+    }
+   },
+   "noCircle": {
+    "prof.circle": false
+   },
+   "hold20": {
+    "prof.holdTime": [
+     15,
+     25
+    ],
+    "prof.quietSelf": 10
+   },
+   "hold55": {
+    "prof.holdTime": [
+     50,
+     65
+    ]
+   },
+   "cohesion0": {
+    "all.cohesion": 0
+   },
+   "cohesion120": {
+    "all.cohesion": 120
+   },
+   "cover1": {
+    "all.coverWait": true,
+    "all.returnLead": 1
+   },
+   "retreat0": {
+    "all.retreatHP": 0
+   },
+   "leadHeavy100": {
+    "all.leadHeavy": 100
+   },
+   "heavyAngle20": {
+    "cls.heavy.angle": 20
+   },
+   "heavyAngle40": {
+    "cls.heavy.angle": 40
+   },
+   "medAngle10": {
+    "cls.medium.angle": 10
+   },
+   "tgtTTK": {
+    "all.tgt": true
+   },
+   "focusLight": {
+    "team.focusEvery": 0.5,
+    "team.focusMin": 2,
+    "team.focusLight": 8
+   }
+  }
+ },
+ "5": {
+  "note": "base: round 4 base + no circling; all four opponents (the guard targets losses by capture)",
+  "cases": 120,
+  "opps": "easy,normal,hard,insane",
+  "seed": 740000,
+  "common": {
+   "all.scootAll": 3,
+   "team.plan": "mass-flank",
+   "all.retreatHP": 0.15,
+   "all.cohesion": 200,
+   "all.noTraits": true,
+   "prof.circle": false
+  },
+  "variants": {
+   "base": {},
+   "guard1": {
+    "team.guard": 1,
+    "team.guardRelease": 2
+   },
+   "guard1r3": {
+    "team.guard": 1,
+    "team.guardRelease": 3
+   },
+   "sweep10": {
+    "team.sweep": 10
+   },
+   "sweep20": {
+    "team.sweep": 20
+   },
+   "sweep35": {
+    "team.sweep": 35
+   },
+   "cohesion120": {
+    "all.cohesion": 120
+   },
+   "hold20": {
+    "prof.holdTime": [
+     15,
+     25
+    ],
+    "prof.quietSelf": 10
+   },
+   "coh120hold20": {
+    "all.cohesion": 120,
+    "prof.holdTime": [
+     15,
+     25
+    ],
+    "prof.quietSelf": 10
+   },
+   "tdBack": {
+    "cls.td.cohesion": 0,
+    "cls.td.rangeK": 1.15
+   },
+   "lightsFree": {
+    "cls.light.cohesion": 0
+   },
+   "heavyNoScoot": {
+    "cls.heavy.scootAll": 0
+   },
+   "medNoScoot": {
+    "cls.medium.scootAll": 0
+   },
+   "pushLead1": {
+    "team.pushLead": 1
+   },
+   "pushLead3": {
+    "team.pushLead": 3
+   },
+   "standoff10": {
+    "all.standoff": 10
+   }
+  }
+ },
+ "6a": {
+  "note": "all-heavy lineups only (the held-out breakdown showed them weakest): slow teams skip the flank",
+  "cases": 100,
+  "opps": "easy,normal,hard,insane",
+  "seed": 750000,
+  "only": {
+   "lineup": "heavies"
+  },
+  "common": {
+   "all.scootAll": 3,
+   "team.plan": "mass-flank",
+   "all.retreatHP": 0.15,
+   "all.cohesion": 200,
+   "all.noTraits": true,
+   "prof.circle": false
+  },
+  "variants": {
+   "base": {},
+   "slowInsane": {
+    "team.slowBelow": 75,
+    "team.slowPlan": "insane"
+   },
+   "slowTwo": {
+    "team.slowBelow": 75,
+    "team.slowPlan": "two"
+   },
+   "slowMass": {
+    "team.slowBelow": 75,
+    "team.slowPlan": "mass"
+   }
+  }
+ },
+ "6b": {
+  "note": "every lineup: the slow-team rule at two thresholds",
+  "cases": 150,
+  "opps": "easy,normal,hard,insane",
+  "seed": 760000,
+  "common": {
+   "all.scootAll": 3,
+   "team.plan": "mass-flank",
+   "all.retreatHP": 0.15,
+   "all.cohesion": 200,
+   "all.noTraits": true,
+   "prof.circle": false
+  },
+  "variants": {
+   "base": {},
+   "slow75": {
+    "team.slowBelow": 75,
+    "team.slowPlan": "insane"
+   },
+   "slow85": {
+    "team.slowBelow": 85,
+    "team.slowPlan": "insane"
+   }
+  }
+ }
+}

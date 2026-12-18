@@ -1,0 +1,9 @@
+# Local secrets written by `elevenlabs onboard`
+/.env.local
+/node_modules
+/tools/sfx_takes
+/tools/gemini_raw
+/.env.gemini
+
+# Recorded footage and the YouTube cut (tools/footage/): several GB of video
+media/footage/

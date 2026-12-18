@@ -1,0 +1,19 @@
+{
+  "name": "sidescrape",
+  "private": true,
+  "description": "Sidescrape tank battler. The game needs no install: open index.html. These packages are only for the sound tools.",
+  "scripts": {
+    "sfx": "node --env-file=.env.local tools/elevenlabs_sfx.mjs",
+    "sfx:pick": "node tools/elevenlabs_sfx.mjs --pick",
+    "test": "node tests/run_tests.js --battles 60",
+    "art:gemini": "node --env-file=.env.gemini tools/gemini_art.js",
+    "music": "node tools/music_convert.js"
+  },
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.79.0",
+    "jpeg-js": "^0.4.4",
+    "lamejs": "^1.2.1",
+    "mp4-muxer": "^5.2.2",
+    "mpg123-decoder": "^1.0.3"
+  }
+}

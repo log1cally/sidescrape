@@ -1,0 +1,10 @@
+round,what_changed,heldout_score,se,easy_wins,normal_wins,hard_wins,insane_wins,battles_per_opponent,kept
+0,Insane made fair (the starting point),0.678,0.013,390,346,265,195,400,yes
+1,shoot then take cover for every class (scootAll 3),0.726,0.013,388,352,281,227,400,yes
+2,two lanes; fight on to 15%; cohesion 200; no personalities,0.737,0.013,378,351,283,237,400,yes
+3,whole team down one flank instead of two lanes,0.832,0.011,382,362,325,293,400,yes
+4,no circling,0.835,0.011,382,368,323,294,400,yes
+5,screens: home guard; roll-up sweep; patience; ranges; push thresholds,0.835,0.011,382,368,323,294,400,none adopted
+tuning A1,9 per-class changes kept at one standard error,0.815,0.011,378,363,320,275,400,no (undone)
+tuning B1,25 values with confirmation: no change survived,0.835,0.011,382,368,323,294,400,no change
+6,slow teams skip the flank (screened only),,,,,,,,no

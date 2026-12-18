@@ -1,0 +1,63 @@
+{
+ "Insane-style scoot only (TDs, lights)": {
+  "all.scootAll": null
+ },
+ "Insane three-lane plan": {
+  "team.plan": null
+ },
+ "Two lanes, not one flank": {
+  "team.plan": "two"
+ },
+ "Whole team down the centre": {
+  "team.plan": "mass"
+ },
+ "Retreat as Insane (35%)": {
+  "all.retreatHP": null
+ },
+ "No cohesion": {
+  "all.cohesion": null
+ },
+ "Random personalities back": {
+  "all.noTraits": null,
+  "all.retreatHP": null
+ },
+ "Circling back on": {
+  "prof.circle": true
+ },
+ "No weak-spot aim": {
+  "prof.weakspot": false
+ },
+ "No crossfire": {
+  "prof.crossfire": 0
+ },
+ "No flanking moves": {
+  "prof.flank": false
+ },
+ "No sidescraping": {
+  "prof.sidescrape": false
+ },
+ "No peek-a-boo or reload reading": {
+  "prof.peek": false,
+  "prof.reloadAware": false
+ },
+ "No focus fire": {
+  "prof.focus": 0
+ },
+ "No blind fire": {
+  "prof.blindFire": false
+ },
+ "No hunting": {
+  "prof.hunt": false
+ },
+ "No danger map": {
+  "prof.danger": false
+ },
+ "Everything of Impossible's off (the fair Insane copy)": {
+  "all.scootAll": null,
+  "team.plan": null,
+  "all.retreatHP": null,
+  "all.cohesion": null,
+  "all.noTraits": null,
+  "prof.circle": null
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "flat": {
+  "all.scootAll": 3,
+  "team.plan": "mass-flank",
+  "all.retreatHP": 0.15,
+  "all.cohesion": 200,
+  "all.noTraits": true,
+  "prof.circle": false,
+  "team.flank_otterbrook": "south"
+ },
+ "round": 2,
+ "k": 25,
+ "curve": [
+  {
+   "round": 0,
+   "J": 0.7507951651576391,
+   "se": 0.014301187698378617,
+   "by": {
+    "easy": 0.9694683754688077,
+    "normal": 0.8816089803944108,
+    "hard": 0.7175838549232623,
+    "insane": 0.6556284376372437
+   },
+   "flat": {
+    "all.scootAll": 3,
+    "team.plan": "mass-flank",
+    "all.retreatHP": 0.15,
+    "all.cohesion": 200,
+    "all.noTraits": true,
+    "prof.circle": false
+   }
+  },
+  {
+   "round": 1,
+   "J": 0.7351235716179544,
+   "se": 0.014520866798742116,
+   "by": {
+    "easy": 0.971232951444052,
+    "normal": 0.8556781478199094,
+    "hard": 0.7031468160275924,
+    "insane": 0.639801505253224
+   },
+   "gain": -0.015671593539684725,
+   "flat": {
+    "all.scootAll": 3,
+    "team.plan": "mass-flank",
+    "all.retreatHP": 0.15,
+    "all.cohesion": 200,
+    "all.noTraits": true,
+    "prof.circle": false,
+    "all.coverWait": true
+   }
+  },
+  {
+   "round": 2,
+   "J": 0.7539294462511688,
+   "se": 0.014232280612416706,
+   "by": {
+    "easy": 0.9662850985161615,
+    "normal": 0.8802862111386603,
+    "hard": 0.7316601151859922,
+    "insane": 0.654364149040057
+   },
+   "gain": 0.003134281093529645,
+   "flat": {
+    "all.scootAll": 3,
+    "team.plan": "mass-flank",
+    "all.retreatHP": 0.15,
+    "all.cohesion": 200,
+    "all.noTraits": true,
+    "prof.circle": false,
+    "team.flank_otterbrook": "south"
+   }
+  }
+ ],
+ "stale": 2,
+ "startedAt": "2026-11-21T05:59:14.973Z"
+}

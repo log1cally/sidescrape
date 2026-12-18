@@ -1,0 +1,9 @@
+{
+ "all.scootAll": 3,
+ "team.plan": "mass-flank",
+ "all.retreatHP": 0.15,
+ "all.cohesion": 200,
+ "all.noTraits": true,
+ "prof.circle": false,
+ "team.flank_otterbrook": "south"
+}

@@ -1,0 +1,253 @@
+{
+ "note": "Coordinate-search space for Impossible (tools/train_impossible.js tune). default = the value in force when the key is unset; only = cases restricted to one map.",
+ "start": {
+  "all.scootAll": 3,
+  "team.plan": "mass-flank",
+  "all.retreatHP": 0.15,
+  "all.cohesion": 200,
+  "all.noTraits": true,
+  "prof.circle": false
+ },
+ "params": [
+  {
+   "key": "team.flank_holloway",
+   "values": [
+    "random",
+    "north",
+    "south"
+   ],
+   "default": "random",
+   "only": {
+    "mapId": "holloway"
+   }
+  },
+  {
+   "key": "team.flank_otterbrook",
+   "values": [
+    "random",
+    "north",
+    "south"
+   ],
+   "default": "random",
+   "only": {
+    "mapId": "otterbrook"
+   }
+  },
+  {
+   "key": "team.flank_vellmarch",
+   "values": [
+    "random",
+    "north",
+    "south"
+   ],
+   "default": "random",
+   "only": {
+    "mapId": "vellmarch"
+   }
+  },
+  {
+   "key": "cls.light.retreatHP",
+   "values": [
+    0,
+    0.15,
+    0.3
+   ],
+   "default": 0.15
+  },
+  {
+   "key": "cls.medium.retreatHP",
+   "values": [
+    0,
+    0.15,
+    0.3
+   ],
+   "default": 0.15
+  },
+  {
+   "key": "cls.heavy.retreatHP",
+   "values": [
+    0,
+    0.15,
+    0.3
+   ],
+   "default": 0.15
+  },
+  {
+   "key": "cls.td.retreatHP",
+   "values": [
+    0,
+    0.15,
+    0.3
+   ],
+   "default": 0.15
+  },
+  {
+   "key": "cls.heavy.scootAll",
+   "values": [
+    0,
+    3
+   ],
+   "default": 3
+  },
+  {
+   "key": "cls.light.cohesion",
+   "values": [
+    120,
+    200,
+    300
+   ],
+   "default": 200
+  },
+  {
+   "key": "cls.medium.cohesion",
+   "values": [
+    120,
+    200,
+    300
+   ],
+   "default": 200
+  },
+  {
+   "key": "cls.heavy.cohesion",
+   "values": [
+    120,
+    200,
+    300
+   ],
+   "default": 200
+  },
+  {
+   "key": "cls.td.cohesion",
+   "values": [
+    120,
+    200,
+    300
+   ],
+   "default": 200
+  },
+  {
+   "key": "cls.light.quietK",
+   "values": [
+    0.6,
+    1,
+    1.6
+   ],
+   "default": 1
+  },
+  {
+   "key": "cls.td.quietK",
+   "values": [
+    0.6,
+    1,
+    1.6
+   ],
+   "default": 1
+  },
+  {
+   "key": "cls.light.rangeK",
+   "values": [
+    0.85,
+    1,
+    1.15
+   ],
+   "default": 1
+  },
+  {
+   "key": "cls.medium.rangeK",
+   "values": [
+    0.85,
+    1,
+    1.15
+   ],
+   "default": 1
+  },
+  {
+   "key": "cls.heavy.rangeK",
+   "values": [
+    0.85,
+    1,
+    1.15
+   ],
+   "default": 1
+  },
+  {
+   "key": "cls.heavy.angle",
+   "values": [
+    20,
+    30,
+    40
+   ],
+   "default": 30
+  },
+  {
+   "key": "all.coverWait",
+   "values": [
+    false,
+    true
+   ],
+   "default": false
+  },
+  {
+   "key": "prof.holdTime",
+   "values": [
+    [
+     15,
+     25
+    ],
+    [
+     30,
+     45
+    ],
+    [
+     50,
+     65
+    ]
+   ],
+   "default": [
+    30,
+    45
+   ]
+  },
+  {
+   "key": "prof.quietSelf",
+   "values": [
+    10,
+    15,
+    22
+   ],
+   "default": 15
+  },
+  {
+   "key": "tank.leviathan.coverWait",
+   "values": [
+    false,
+    true
+   ],
+   "default": false
+  },
+  {
+   "key": "tank.bulwark.retreatHP",
+   "values": [
+    0,
+    0.15
+   ],
+   "default": 0.15
+  },
+  {
+   "key": "tank.vespid.cohesion",
+   "values": [
+    0,
+    200
+   ],
+   "default": 200
+  },
+  {
+   "key": "tank.pyre.cohesion",
+   "values": [
+    0,
+    200
+   ],
+   "default": 200
+  }
+ ]
+}
